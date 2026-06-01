@@ -1,0 +1,6 @@
+{
+  "name": "AI Sensor & Vision",
+  "description": "Interactive AI assistant that connects real-time video, speech-to-speech, and on-board device sensors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
